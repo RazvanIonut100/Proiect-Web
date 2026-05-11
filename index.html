@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proiect Tehnologii Web - Filtrare</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Sistem de Filtrare Valori</h1>
+            <p>Realizat de: Pricop Razvan si Amarica Alexandra</p>
+        </header>
+
+        <div class="main-layout">
+
+            <div class="input-column">
+                <div class="input-section">
+                    <label for="numberInput">Introduceți numere separate prin spațiu:</label>
+                    <input type="text" id="numberInput" placeholder="Ex: 1 2 3 4 5 678">
+                    <button id="filterBtn">Filtrează Manual</button>
+                </div>
+
+                <div class="file-section">
+                    <label for="fileInput">Sau încărcați un fișier .txt (filtrare rânduri pare):</label>
+                    <input type="file" id="fileInput" accept=".txt">
+                </div>
+
+                <div class="api-info">
+                    <p>🔗 <strong>Backend API:</strong> <code>http://localhost:3000/api</code></p>
+                    <ul>
+                        <li><code>POST /api/filter-manual</code> – filtrare numere</li>
+                        <li><code>POST /api/filter-file</code> – filtrare fișier .txt</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="display-column">
+                <div id="resultArea" class="result-section">
+                    <p>Rezultatul va apărea aici...</p>
+                </div>
+
+                <div class="history-section">
+                    <h2>Istoric Filtrări</h2>
+                    <div class="table-wrapper">
+                        <table id="historyTable">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Ora</th>
+                                    <th>Sursa</th>
+                                    <th>Rezultat</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody id="historyBody">
+                                <tr><td colspan="5">Nicio înregistrare.</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <button id="clearHistoryBtn" class="btn-danger">Șterge Istoric</button>
+                </div>
+            </div>
+
+        </div>
+
+        <footer>
+    <p>2026 - Proiect Tehnologii Web</p>
+    
+    <div class="w3c-validation">
+        <a href="https://jigsaw.w3.org/css-validator/check/referer">
+            <img src="https://jigsaw.w3.org/css-validator/images/vcss-blue" 
+                 alt="CSS valid!" />
+        </a>
+    </div>
+</footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
